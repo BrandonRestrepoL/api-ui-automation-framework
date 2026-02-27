@@ -1,0 +1,23 @@
+{
+  "minimal": {
+    "id": "##(petId)",
+    "name": "Tobi",
+    "status": "available"
+  },
+  "full": {
+    "id": "##(petId)",
+    "category": { "id": 0, "name": "dog" },
+    "name": "Tobi",
+    "photoUrls": ["foto.jpg"],
+    "tags": [{ "id": 0, "name": "string" }],
+    "status": "available"
+  },
+  "update": {
+    "id": "##(petId)",
+    "category": { "id": 1, "name": "Perro" },
+    "name": "Sakura",
+    "photoUrls": ["pictureUpdate.jpg"],
+    "tags": [{ "id": 0, "name": "string" }],
+    "status": "sold"
+  }
+}
